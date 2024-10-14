@@ -1,0 +1,5 @@
+* [Server Setup - CentOS](https://1drv.ms/w/s!Au9bUMk5NebdsRQoIcYoCVHlMaxW?e=0PbL4O)
+* [Server Setup - Ubuntu](https://1drv.ms/w/s!Au9bUMk5NebdsRbbE7cJfu1pktmh?e=HvtyU5)
+* [Grep Lab](https://1drv.ms/w/s!Au9bUMk5NebdsS0X5nwpcwFtfznZ?e=4XUpZx)
+* [Sed Lab](https://1drv.ms/w/s!Au9bUMk5NebdsTcdH7aNqTIT2cfZ?e=52vJl5)
+* [Awk Lab](https://1drv.ms/w/s!Au9bUMk5NebdsVLXsCX-gdeKBhbY?e=AyYxFy)
