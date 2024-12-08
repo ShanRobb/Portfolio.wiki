@@ -3,3 +3,4 @@
 * [Grep Lab](https://1drv.ms/w/s!Au9bUMk5NebdsS0X5nwpcwFtfznZ?e=4XUpZx)
 * [Sed Lab](https://1drv.ms/w/s!Au9bUMk5NebdsTcdH7aNqTIT2cfZ?e=52vJl5)
 * [Awk Lab](https://1drv.ms/w/s!Au9bUMk5NebdsVLXsCX-gdeKBhbY?e=AyYxFy)
+* [Setup Part 2](https://1drv.ms/w/c/dde63539c9505bef/EQCYXO8r8fBHjhMCIvQe2hoBBJp-7n5f5_Swtn797jNwig?e=kIaN2p)
