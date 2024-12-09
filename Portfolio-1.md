@@ -5,3 +5,5 @@
 * [Sed Lab](https://1drv.ms/w/s!Au9bUMk5NebdsTcdH7aNqTIT2cfZ?e=52vJl5)
 * [Awk Lab](https://1drv.ms/w/s!Au9bUMk5NebdsVLXsCX-gdeKBhbY?e=AyYxFy)
 * [Setup Part 2](https://1drv.ms/w/c/dde63539c9505bef/EQCYXO8r8fBHjhMCIvQe2hoBBJp-7n5f5_Swtn797jNwig?e=kIaN2p)
+* [Networking Script - CentOS](https://github.com/ShanRobb/Networking-Scripts/blob/4efbf9fd50bf44cbaaf3928a95baa76018cd6933/Centos%20Script)
+* [Networking Script - Ubuntu](https://github.com/ShanRobb/Networking-Scripts/blob/4efbf9fd50bf44cbaaf3928a95baa76018cd6933/Ubuntu%20Script)
